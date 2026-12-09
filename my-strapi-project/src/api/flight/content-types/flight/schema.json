@@ -1,0 +1,41 @@
+{
+  "kind": "collectionType",
+  "collectionName": "flights",
+  "info": {
+    "singularName": "flight",
+    "pluralName": "flights",
+    "displayName": "Flight"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "FlightNumber": {
+      "type": "string",
+      "required": true
+    },
+    "Airline": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::airline.airline",
+      "required": true
+    },
+    "Seats": {
+      "type": "integer",
+      "required": true
+    },
+    "OriginAirport": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::airport.airport",
+      "required": true
+    },
+    "DestinationAirport": {
+      "type": "relation",
+      "relation": "oneToOne",
+      "target": "api::airport.airport",
+      "required": true
+    }
+  }
+}
