@@ -33,7 +33,7 @@ I built a REST API with Strapi that links flights to airlines and their origin a
 
 2. Fill in the required local values in `.env`, then run `npm run develop`.
 3. Open the [Strapi admin panel](http://localhost:1337/admin). Create and publish sample airlines and airports first, then publish flights linked to them. Configure API access for the operations you want to test.
-4. Import the collection from `postman/` and point it to `http://localhost:1337`. Start with `GET /api/flights`. Use your local record identifiers in requests with flight IDs or relationships.
+4. Import the collection from `Flights API.postman_collection.json` and point it to `http://localhost:1337`. Start with `GET /api/flights`. Use your local record identifiers in requests with flight IDs or relationships.
 5. You must start Strapi and install `requests` so you can run python script.
 
 
