@@ -53,7 +53,7 @@ I built a REST API with Strapi that links flights to airlines and their origin a
 Built for the MIT xPRO Professional Certificate in Data Engineering. 
 
 <a class="anchor" id="references"></a>
->## references
+>## References
 
 [Strapi REST API reference](https://docs.strapi.io/cms/api/rest)
 
