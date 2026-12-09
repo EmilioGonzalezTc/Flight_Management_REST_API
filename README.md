@@ -1,4 +1,4 @@
-# Flights_API
+# Flight_Management_REST_API
 
 I built a REST API with Strapi that links flights to airlines and their origin and destination airports. I tested create, read, update, and delete operations in Postman and used Python to retrieve flight records as JSON.
 
